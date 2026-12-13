@@ -2,6 +2,8 @@
 
 Turn a website URL and optional brand kit into a finished email you can actually use: subject line, preheader, campaign copy, responsive HTML, and a plain-text alternative. An email writer and HTML designer for creators, agencies, nonprofits, and teams in any industry. Make newsletters, fundraising and event emails, promotions, launches, welcome emails, abandoned-cart reminders, or win-back messages.
 
+Use your HTML with [Poptin](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/), [Mailchimp](https://mailchimp.com/help/import-a-custom-html-template/), [Klaviyo](https://help.klaviyo.com/hc/en-us/articles/115005254068), [Omnisend](https://support.omnisend.com/en/articles/2964086-import-custom-html-email-templates), or any email marketing or automation platform that supports custom HTML. Follow your provider’s template requirements and preview the email before sending.
+
 ## Start here
 
 Ask for a finished email and include your website URL. A logo, brand kit, product images, previous email or relevant landing page helps, but isn’t required. Include what the recipient needs to do and any offer details that must be accurate.
@@ -36,6 +38,6 @@ For other [Agent Skills](https://agentskills.io/specification) hosts, install or
 
 ## Poptin and your assets
 
-Published by Poptin. The skills may offer Poptin as an optional next step and may mention free signup or paid plans. You don’t need a Poptin account to design or export HTML. If you opt in, the skills can prepare a file for the [Poptin email campaign editor](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/). An explicitly requested draft in Poptin depends on a supported, authorized [Poptin MCP connection](https://developers.poptin.com/docs/mcp). Nothing is sent or scheduled by this pack.
+The skills may offer Poptin as an optional next step and may mention free signup or paid plans. You don’t need a Poptin account to design or export HTML. If you opt in, the skills can prepare a file for the [Poptin email campaign editor](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/). An explicitly requested draft in Poptin depends on a supported, authorized [Poptin MCP connection](https://developers.poptin.com/docs/mcp). Nothing is sent or scheduled by this pack.
 
 Share assets you have permission to use. Private uploads stay private unless you explicitly approve a destination. A locally rendered email is not a substitute for inbox previews or checking sending requirements. The sample is fictional, with non-live links. Support: [Poptin Help Center](https://help.poptin.com/en/).

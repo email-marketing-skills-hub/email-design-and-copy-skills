@@ -1,8 +1,8 @@
 {
   "name": "automations-app-email-design-copy",
   "displayName": "Email Design & Copy - Automations.app",
-  "version": "1.0.0",
-  "description": "Email design, email copy, and an email writer in one pack. Start with a website URL and optional brand kit to create subject lines, preheaders, calls to action, and responsive email HTML. Built for creators, agencies, nonprofits, and teams in any industry. Design newsletters, product launches, promotions, welcome emails, and more. Published by Poptin. No account needed to create HTML. Preparing a Poptin email campaign is optional.",
+  "version": "1.0.1",
+  "description": "Email design, email copy, and an email writer in one pack. Start with a website URL and optional brand kit to create subject lines, preheaders, calls to action, and responsive email HTML. Built for creators, agencies, nonprofits, and teams in any industry. Design newsletters, launches, promotions, welcome emails, and more. Use it with Poptin, Mailchimp, Klaviyo, Omnisend, or any email marketing or automation platform that supports custom HTML.",
   "author": {
     "name": "Poptin",
     "url": "https://www.poptin.com/"
