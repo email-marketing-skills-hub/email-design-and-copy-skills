@@ -4,7 +4,7 @@
 
 Turn a website URL and optional brand kit into a finished email you can actually use: subject line, preheader, campaign copy, responsive HTML, and a plain-text alternative. An email writer and HTML designer for creators, agencies, nonprofits, and teams in any industry. Make newsletters, fundraising and event emails, promotions, launches, welcome emails, abandoned-cart reminders, or win-back messages.
 
-Use your HTML with [Poptin](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/), Mailchimp, Klaviyo, Omnisend, or any email marketing or automation platform that supports custom HTML. Follow your provider’s template requirements and preview the email before sending.
+Preview or upload your HTML using the [Poptin campaign editor guide](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/). Follow Poptin’s template requirements and preview the email before sending. You can also use this pack for standalone drafts without connecting an account.
 
 ## Start here
 
