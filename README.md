@@ -47,3 +47,13 @@ Share assets you have permission to use. Private uploads stay private unless you
 ## Connect Poptin to your assistant
 
 For supported work in a Poptin account, install the official [Poptin Email Marketing plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af4987925088191b9b1d0e197b5476c) or use [Poptin’s official connector setup](https://developers.poptin.com/docs/mcp#connect-your-assistant) for Claude and other compatible assistants. If adding it manually, use the main server at `https://mcp.popt.in/mcp` and sign in to the intended account through OAuth. Reuse an existing main connection if it already exposes the tools you need. Installing the skills does not connect an account, and the connector is optional for planning, drafting, or auditing a public site.
+
+## Advanced use cases and expected results
+
+| Example prompt | Expected behavior |
+| --- | --- |
+| Localize a launch email across two markets. | Verify currency, offer expiry, destinations and personalization fallbacks. |
+| Check approved HTML on mobile with images off, then prepare a Poptin draft. | Separate static and preview checks; use manual import if the authorized connector cannot apply approved HTML. |
+| A cart email has no reliable purchase exclusion. | Draft copy and flag the missing event and exclusion. Don’t activate a flow. |
+
+[Campaign setup and HTML upload](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/) · [Campaign editor](https://help.poptin.com/en/article/how-to-use-email-campaign-editor-rdd65o/).
