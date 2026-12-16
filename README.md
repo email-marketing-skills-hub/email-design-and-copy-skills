@@ -2,6 +2,8 @@
 
 Turn a website URL and optional brand kit into a finished email you can actually use: subject line, preheader, campaign copy, responsive HTML, and a plain-text alternative. An email writer and HTML designer for creators, agencies, nonprofits, and teams in any industry. Make newsletters, fundraising and event emails, promotions, launches, welcome emails, abandoned-cart reminders, or win-back messages.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 Preview or upload your HTML using the [Poptin campaign editor guide](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/). Follow Poptin’s template requirements and preview the email before sending. You can also use this pack for standalone drafts without connecting an account.
 
 ## Start here
@@ -55,3 +57,5 @@ For supported work in a Poptin account, install the official [Poptin Email Marke
 | A cart email has no reliable purchase exclusion. | Draft copy and flag the missing event and exclusion. Don’t activate a flow. |
 
 [Campaign setup and HTML upload](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/) · [Campaign editor](https://help.poptin.com/en/article/how-to-use-email-campaign-editor-rdd65o/).
+
+**If these skills were useful, please give this repo a star ⭐.**
